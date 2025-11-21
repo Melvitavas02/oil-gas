@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Robert Fox",
+    "role": "CEO & Founder",
+    "image": "/placeholder.svg?height=400&width=400"
+  },
+  {
+    "id": 2,
+    "name": "Kristin Watson",
+    "role": "Chief Engineer",
+    "image": "/placeholder.svg?height=400&width=400"
+  },
+  {
+    "id": 3,
+    "name": "Jerome Bell",
+    "role": "Operations Director",
+    "image": "/placeholder.svg?height=400&width=400"
+  },
+  {
+    "id": 4,
+    "name": "Cody Fisher",
+    "role": "Sustainability Lead",
+    "image": "/placeholder.svg?height=400&width=400"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "The Future of Sustainable Offshore Drilling",
+    "excerpt": "Exploring new technologies that reduce environmental impact while maintaining efficiency in offshore operations.",
+    "date": "October 15, 2023",
+    "author": "Dr. Sarah Chen",
+    "image": "/placeholder.svg?height=600&width=800",
+    "category": "Sustainability"
+  },
+  {
+    "id": 2,
+    "title": "Innovations in Industrial Safety Protocols",
+    "excerpt": "How AI and IoT are revolutionizing worker safety in high-risk industrial environments.",
+    "date": "November 2, 2023",
+    "author": "Mark Johnson",
+    "image": "/placeholder.svg?height=600&width=800",
+    "category": "Safety"
+  },
+  {
+    "id": 3,
+    "title": "Global Energy Trends for 2024",
+    "excerpt": "A comprehensive analysis of the shifting landscape in global energy production and consumption.",
+    "date": "December 10, 2023",
+    "author": "Elena Rodriguez",
+    "image": "/placeholder.svg?height=600&width=800",
+    "category": "Market Analysis"
+  }
+]

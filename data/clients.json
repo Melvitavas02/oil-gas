@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Global Energy",
+    "logo": "/placeholder.svg?height=100&width=200&text=Global+Energy"
+  },
+  {
+    "id": 2,
+    "name": "EcoSystems",
+    "logo": "/placeholder.svg?height=100&width=200&text=EcoSystems"
+  },
+  {
+    "id": 3,
+    "name": "BuildCorp",
+    "logo": "/placeholder.svg?height=100&width=200&text=BuildCorp"
+  },
+  {
+    "id": 4,
+    "name": "PowerGrid",
+    "logo": "/placeholder.svg?height=100&width=200&text=PowerGrid"
+  },
+  {
+    "id": 5,
+    "name": "ChemTech",
+    "logo": "/placeholder.svg?height=100&width=200&text=ChemTech"
+  },
+  {
+    "id": 6,
+    "name": "MarineSol",
+    "logo": "/placeholder.svg?height=100&width=200&text=MarineSol"
+  }
+]

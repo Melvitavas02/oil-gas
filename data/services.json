@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Oil & Gas Engineering",
+    "description": "Comprehensive engineering solutions for upstream, midstream, and downstream operations.",
+    "icon": "Droplet"
+  },
+  {
+    "id": 2,
+    "title": "Industrial Construction",
+    "description": "Turnkey construction services for large-scale industrial facilities and infrastructure.",
+    "icon": "HardHat"
+  },
+  {
+    "id": 3,
+    "title": "Power Generation",
+    "description": "Sustainable and efficient power generation systems for modern energy needs.",
+    "icon": "Zap"
+  },
+  {
+    "id": 4,
+    "title": "Chemical Processing",
+    "description": "Advanced chemical processing technologies and plant optimization services.",
+    "icon": "FlaskConical"
+  },
+  {
+    "id": 5,
+    "title": "Maintenance & Support",
+    "description": "24/7 maintenance and operational support to ensure maximum uptime.",
+    "icon": "Wrench"
+  },
+  {
+    "id": 6,
+    "title": "Environmental Consulting",
+    "description": "Expert guidance on environmental compliance and sustainability practices.",
+    "icon": "Leaf"
+  }
+]
